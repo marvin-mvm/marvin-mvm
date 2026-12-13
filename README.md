@@ -4,11 +4,11 @@
 
 I build with AI every day, and I test my own ideas, not just new features.
 
-**My story.** I learned to build with AI from YouTube. I started using Lovable in mid-2025, joined Lovable Shipped Season 1 and finished in the top 3% of ~6,000, and launched two SaaS products on my own. A US company then found my Upwork profile and hired me directly within two days to build AI systems full-time. I'm now in a Generative AI and Agentic AI program at the Asian Institute of Management (AACSB-accredited), because self-taught skills deserve structured study too.
+**My story.** I came into software after 10 years managing engineering projects and running my own import and e-commerce business end to end. That background shaped how I build with AI: fast execution, backed by tests, guardrails, and real business math. I placed in the top 3% of ~6,000 entrants in Lovable Shipped Season 1 and launched two SaaS products solo. Two months after I finished the second, a US company hired me full-time within 48 hours of our first interview. I'm also completing the Generative AI and Agentic AI program at the Asian Institute of Management (AACSB-accredited) to pair daily shipping with formal study.
 
 **How I think.** I'm a mechanical engineer, so I approach AI as a system: inputs, failure points, and safety limits. Most of what I build is the part that makes AI safe to leave running: human approval steps, spending limits, accuracy checks, and logs of what was decided.
 
-**What I do now.** I build the AI and automation work for two US companies under one owner: internal tools, integrations with warehouse, CRM and payment APIs, and AI agents that wait for a person before any step that costs money or breaks a rule. I build with Claude Code: I design the system, research and test the APIs, direct the code, and check the result before it goes live.
+**What I do now.** I lead the AI and automation work for two US companies under one owner: internal tools, integrations with warehouse, CRM and payment APIs, and AI agents that wait for a person before any step that costs money or breaks a rule. I build with Claude Code: I design the system, research and test the APIs, direct the code, and check the result before it goes live, with 1,500+ automated tests guarding production.
 
 ## Selected work
 
